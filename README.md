@@ -1,46 +1,37 @@
-<div align="center">
+<p align="center"><img src="assets/header.png" alt="João Victor Oliveira. Python, IA e automação. Automação de processos, dados e IA aplicada a negócios." width="100%"></p>
 
-<img src="assets/banner.svg" alt="João Victor Oliveira: do fiscal e contábil para desenvolvimento com Python e IA" width="100%">
+<p align="center">
+  <em>Python, IA e Automação · 📍 São Paulo, Brasil · Experiência fiscal e contábil</em>
+</p>
 
-<br>
+<p align="center">
+  <code>Python</code> • <code>Claude Code</code> • <code>Codex</code> • <code>Git</code> • <code>GitHub</code> • <code>Linux</code><br/>
+  <code>XML</code> • <code>Excel</code> • <code>Power Query</code> • <code>Automação de processos</code> • <code>Implantação de sistemas</code>
+</p>
 
-<a href="https://www.linkedin.com/in/jota-v/"><img src="https://img.shields.io/badge/LinkedIn-Falar_comigo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Abrir meu LinkedIn"></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/jota-v/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:joaoofficial@icloud.com"><img src="https://img.shields.io/badge/joaoofficial@icloud.com-1B2632?style=for-the-badge&logo=icloud&logoColor=white" alt="E-mail"/></a>
+</p>
 
-</div>
+---
 
-## Quem sou
+### 🧠 Sobre mim
 
-Em transição de carreira da área fiscal e contábil para a tecnologia, com foco em **desenvolvimento com Python, IA e automação**. Uso a vivência de negócio para criar soluções úteis às empresas e quero crescer em engenharia de IA aplicada.
+- 💼 Desde 2022 na rotina fiscal e contábil, levando automação para o dia a dia:
+  - **Consultoria empresarial**: automatizei com Python e IA a conferência de planilhas contra XML de notas e a conferência da DIFAL, na rotina de cerca de 90 clientes.
+  - **Implantação de sistema**: recomendei, configurei e implantei um sistema de gestão financeira e treinei a equipe.
+  - **Escritório contábil**: fechamento contábil, obrigações acessórias, controle de prazos e atendimento direto a clientes.
+- 🤖 Uso IA para construir: defino as regras, escrevo os requisitos, reviso e testo o resultado.
+- 🎓 Análise e Desenvolvimento de Sistemas na Universidade São Judas Tadeu, conclusão em jun/2027.
+- 🎯 Foco em desenvolvimento, automação, dados, integração de sistemas e IA aplicada.
 
-- Automatizei conferências fiscais em Python: planilha contra XML de notas e conferência da DIFAL. Defini as regras e validei os resultados, com IA na geração do código.
-- Implantei um sistema de gestão financeira: recomendei, configurei e treinei a equipe.
-- Trabalho com rotina fiscal e contábil desde 2022, hoje com cerca de 90 clientes do Simples Nacional, Lucro Presumido e Lucro Real.
+### 🛠️ Projetos
 
-## Projetos
+- [**conferidor-nfe**](https://github.com/Joao-Victor-SD-Oliveira/conferidor-nfe): conferência de XML de notas fiscais contra a planilha, com o motivo de cada divergência. Python, FastAPI, PostgreSQL.
+- [**integrador-pedidos-pagamentos**](https://github.com/Joao-Victor-SD-Oliveira/integrador-pedidos-pagamentos): conciliação de pedidos e pagamentos por webhook, sem duplicar registros. Python, PostgreSQL, Docker.
+- [**consulta-reforma-tributaria**](https://github.com/Joao-Victor-SD-Oliveira/consulta-reforma-tributaria): perguntas sobre a LC 214/2025 com o artigo citado na resposta. Python, RAG, pgvector.
 
-Os três estão **em planejamento, ainda sem código**. Cada repositório já traz o problema, o escopo e como o resultado será medido.
-
-| Projeto | O que vai resolver | Tecnologias previstas |
-| --- | --- | --- |
-| [Conferidor de NF-e](https://github.com/Joao-Victor-SD-Oliveira/conferidor-nfe) | Comparar os XML das notas com a planilha e explicar cada divergência | Python, FastAPI, PostgreSQL, pytest, Docker |
-| [Integrador de Pedidos e Pagamentos](https://github.com/Joao-Victor-SD-Oliveira/integrador-pedidos-pagamentos) | Conciliar pedidos e pagamentos e reprocessar falhas sem duplicar | Python, webhooks, PostgreSQL, Docker |
-| [Consulta da Reforma Tributária](https://github.com/Joao-Victor-SD-Oliveira/consulta-reforma-tributaria) | Responder sobre a LC 214/2025 com o artigo citado | Python, pgvector, LLM, FastAPI |
-
-## Habilidades
-
-| Área | O que uso |
-| --- | --- |
-| Python e automação | Scripts com apoio de IA, leitura de XML, conferência e cruzamento de planilhas |
-| IA aplicada | Claude Code e Codex, prompts e requisitos, revisão e teste do código gerado |
-| Dados e ferramentas | Excel intermediário (tabela dinâmica e Power Query), Git, GitHub, Linux |
-| Fiscal | SPED, DCTF Web, EFD-Reinf, DIFAL, PIS/COFINS, IRPJ, CSLL, Domínio, Contmatic, Nibo |
-| Em estudo | Python, SQL e lógica de programação |
-
-## Formação
-
-- Tecnólogo em Análise e Desenvolvimento de Sistemas, Universidade São Judas Tadeu, previsão jun/2027
-- CS50x: Introdução à Ciência da Computação (C, Python e SQL), Harvard, online, em andamento
-
-## Contato
-
-[LinkedIn](https://www.linkedin.com/in/jota-v/)
+<p align="center">
+  <em>Entender o problema, automatizar e ensinar quem vai usar.</em> ☕
+</p>
