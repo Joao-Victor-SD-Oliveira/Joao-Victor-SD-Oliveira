@@ -1,56 +1,46 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="João Victor Oliveira: do fiscal e contábil para dados e automação" width="100%">
+<img src="assets/banner.svg" alt="João Victor Oliveira: do fiscal e contábil para desenvolvimento com Python e IA" width="100%">
 
 <br>
 
 <a href="https://www.linkedin.com/in/jota-v/"><img src="https://img.shields.io/badge/LinkedIn-Falar_comigo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Abrir meu LinkedIn"></a>
-<a href="https://github.com/Joao-Victor-SD-Oliveira?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Ver_repositórios-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver meus repositórios"></a>
 
 </div>
 
----
+## Quem sou
 
-## 👋 Quem sou
+Em transição de carreira da área fiscal e contábil para a tecnologia, com foco em **desenvolvimento com Python, IA e automação**. Uso a vivência de negócio para criar soluções úteis às empresas e quero crescer em engenharia de IA aplicada.
 
-Assistente fiscal e contábil em **transição para dados e automação**.
+- Automatizei conferências fiscais em Python: planilha contra XML de notas e conferência da DIFAL. Defini as regras e validei os resultados, com IA na geração do código.
+- Implantei um sistema de gestão financeira: recomendei, configurei e treinei a equipe.
+- Trabalho com rotina fiscal e contábil desde 2022, hoje com cerca de 90 clientes do Simples Nacional, Lucro Presumido e Lucro Real.
 
-- 🧾 Desde 2022 na rotina fiscal e contábil: apuração de impostos, notas fiscais e obrigações acessórias para empresas do **Simples Nacional, Lucro Presumido e Lucro Real**.
-- 🎓 Cursando **Análise e Desenvolvimento de Sistemas** na Universidade São Judas Tadeu (conclusão em jun/2027).
-- 🎯 Meu plano: usar dados e automação para melhorar controles fiscais, partindo do que já faço no dia a dia.
+## Projetos
 
-## 🛠️ Ferramentas
+Os três estão **em planejamento, ainda sem código**. Cada repositório já traz o problema, o escopo e como o resultado será medido.
 
-**Uso na rotina**
+| Projeto | O que vai resolver | Tecnologias previstas |
+| --- | --- | --- |
+| [Conferidor de NF-e](https://github.com/Joao-Victor-SD-Oliveira/conferidor-nfe) | Comparar os XML das notas com a planilha e explicar cada divergência | Python, FastAPI, PostgreSQL, pytest, Docker |
+| [Integrador de Pedidos e Pagamentos](https://github.com/Joao-Victor-SD-Oliveira/integrador-pedidos-pagamentos) | Conciliar pedidos e pagamentos e reprocessar falhas sem duplicar | Python, webhooks, PostgreSQL, Docker |
+| [Consulta da Reforma Tributária](https://github.com/Joao-Victor-SD-Oliveira/consulta-reforma-tributaria) | Responder sobre a LC 214/2025 com o artigo citado | Python, pgvector, LLM, FastAPI |
 
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power Query](https://img.shields.io/badge/Power_Query-básico-2F6F4E?style=for-the-badge)
-![Tabela Dinâmica](https://img.shields.io/badge/Tabela_Dinâmica-217346?style=for-the-badge)
+## Habilidades
 
-**Em formação**
-
-![SQL](https://img.shields.io/badge/SQL-começando-336791?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/Power_BI-próximo-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Python](https://img.shields.io/badge/Python-próximo-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Estudo anterior**
-
-![Java](https://img.shields.io/badge/Java-2025-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-2025-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-
-## 📂 Repositórios
-
-| Projeto | O que é |
+| Área | O que uso |
 | --- | --- |
-| [Cadastro-De-Pessoas](https://github.com/Joao-Victor-SD-Oliveira/Cadastro-De-Pessoas) | Projeto inicial de estudo em Java e Spring Boot (2025). |
-| 🔜 Primeiro projeto de dados | Consolidador de planilhas com dados abertos de CNPJ, em planejamento. |
+| Python e automação | Scripts com apoio de IA, leitura de XML, conferência e cruzamento de planilhas |
+| IA aplicada | Claude Code e Codex, prompts e requisitos, revisão e teste do código gerado |
+| Dados e ferramentas | Excel intermediário (tabela dinâmica e Power Query), Git, GitHub, Linux |
+| Fiscal | SPED, DCTF Web, EFD-Reinf, DIFAL, PIS/COFINS, IRPJ, CSLL, Domínio, Contmatic, Nibo |
+| Em estudo | Python, SQL e lógica de programação |
 
-## 📫 Vamos conversar?
+## Formação
 
-Se você trabalha com dados, automação ou rotina fiscal, me chame no LinkedIn.
+- Tecnólogo em Análise e Desenvolvimento de Sistemas, Universidade São Judas Tadeu, previsão jun/2027
+- CS50x: Introdução à Ciência da Computação (C, Python e SQL), Harvard, online, em andamento
 
-<div align="center">
+## Contato
 
-<a href="https://www.linkedin.com/in/jota-v/"><img src="https://img.shields.io/badge/Abrir_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Abrir meu LinkedIn"></a>
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/jota-v/)
