@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/header.png" alt="João Victor Oliveira. Python, IA e automação. Automação de processos, dados e IA aplicada a negócios." width="100%"></p>
+<p align="center"><img src="assets/header-azul.png" alt="João Victor Oliveira. Python, IA e automação. Automação de processos, dados e IA aplicada a negócios." width="100%"></p>
 
 <p align="center">
   <em>Python, IA e Automação · 📍 São Paulo, Brasil · Experiência fiscal e contábil</em>
