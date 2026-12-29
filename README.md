@@ -23,7 +23,6 @@
   - **Consultoria empresarial**: automatizei com Python e IA a conferência de planilhas contra XML de notas e a conferência da DIFAL, na rotina de cerca de 90 clientes.
   - **Implantação de sistema**: recomendei, configurei e implantei um sistema de gestão financeira e treinei a equipe.
   - **Escritório contábil**: fechamento contábil, obrigações acessórias, controle de prazos e atendimento direto a clientes.
-- 🤖 Uso IA para construir: defino as regras, escrevo os requisitos, reviso e testo o resultado.
 - 🎓 Análise e Desenvolvimento de Sistemas na Universidade São Judas Tadeu, conclusão em jun/2027.
 - 🎯 Foco em desenvolvimento, automação, dados, integração de sistemas e IA aplicada.
 
